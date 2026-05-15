@@ -16,7 +16,7 @@ Skills are organized into subdirectories, each representing a distinct skill. A 
 
 ## Available Skills
 
-*(None yet. Add your skill here!)*
+- [`k8s-api-conventions`](k8s-api-conventions/SKILL.md): Guides agents to follow Kubernetes API conventions for OSS standards.
 
 ## Contributing
 
